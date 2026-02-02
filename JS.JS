@@ -190,16 +190,3 @@
         });
 
         init();
-import { initializeApp } from "firebase/app";
-import { getAnalytics } from "firebase/analytics";
-const firebaseConfig = {
-  apiKey: "AIzaSyBEgsMecosTNpKwZj4h16xx9lJYIkwLxCU",
-  authDomain: "the-periodic-table-b8932.firebaseapp.com",
-  projectId: "the-periodic-table-b8932",
-  storageBucket: "the-periodic-table-b8932.firebasestorage.app",
-  messagingSenderId: "776306034458",
-  appId: "1:776306034458:web:bb7eadae8bcb9e33a40ea3",
-  measurementId: "G-5VE3FXZF3K"
-};
-const app = initializeApp(firebaseConfig);
-const analytics = getAnalytics(app);
